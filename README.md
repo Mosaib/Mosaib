@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:111827,72:064e3b,100:020617&height=300&section=header&text=MD%20MOSAIB%20KHAN&fontSize=54&fontColor=e6fffa&animation=twinkling&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20AI%20AGENT%20BUILDER&descSize=18&descAlignY=62&descColor=5eead4" alt="Md Mosaib Khan — Full-Stack Engineer and AI Agent Builder" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080b1f,38:111a36,72:282052,100:080b1f&height=260&section=header&text=MD%20MOSAIB%20KHAN&fontSize=56&fontColor=f4f7ff&animation=fadeIn&fontAlignY=40&desc=APPLIED%20AI%20%E2%80%A2%20FULL-STACK%20SYSTEMS%20%E2%80%A2%20PRODUCT%20ENGINEERING&descSize=16&descAlignY=62&descColor=91f7ea" alt="Md Mosaib Khan — Applied AI and Full-Stack Product Engineering" />
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1000&color=5EEAD4&background=020617&center=true&vCenter=true&width=360&height=55&lines=%3E+initializing+mosaib.system;%3E+agents+%2B+APIs+%2B+cloud;%3E+turning+ideas+into+software" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=5EEAD4&background=020617&center=true&vCenter=true&width=760&height=60&lines=%3E+initializing+mosaib.system+...+%5BREADY%5D;%3E+loading%3A+React+%7C+Node.js+%7C+Laravel+%7C+AWS;%3E+mounting+agents%3A+LLMs+%2B+tools+%2B+memory;%3E+status%3A+building+software+that+ships" alt="Animated system status" />
+  <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=15&pause=1200&color=91F7EA&background=080B1F&center=true&vCenter=true&width=360&height=55&lines=Applied+AI+for+products+that+ship;From+interfaces+to+intelligent+agents;Building+the+whole+system%2C+end+to+end" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&pause=1200&color=91F7EA&background=080B1F&center=true&vCenter=true&width=760&height=58&lines=Applied+AI+for+products+that+ship;From+interfaces+to+intelligent+agents;Building+the+whole+system%2C+end+to+end" alt="Animated applied AI and product engineering tagline" />
 </picture>
 
 <br/>
@@ -189,6 +189,6 @@ AI APPLICATIONS & AGENTS   ████████████░░░░░�
 [![LinkedIn](https://img.shields.io/badge/INITIATE_LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=064e3b)](https://linkedin.com/in/md-mosaib-khan)
 [![Email](https://img.shields.io/badge/INITIATE_EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=064e3b)](mailto:mosaibkhan73@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:020617&height=120&section=footer&animation=twinkling" alt="Animated footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080b1f,50:211a4b,100:081a25&height=120&section=footer&text=BUILD%20INTELLIGENTLY.%20SHIP%20WITH%20PURPOSE.&fontSize=20&fontColor=f4f7ff&animation=fadeIn&fontAlignY=52" alt="Build intelligently. Ship with purpose." />
 
 </div>
