@@ -25,22 +25,57 @@
 +  LOCATION  Asansol, West Bengal, India
 +  ROLE      Full-Stack Engineer / AI Agent Builder
 +  EDUCATION B.Tech CSE — Software Engineering, CGPA 8.80
-+  STATUS    3+ years shipping products · exploring forward deployed engineering
++  EXPERIENCE 3+ years across web, backend, and full-stack development
 ```
 
 ---
 
 ## `01` // WHOAMI
 
-I turn real-world problems into practical, intelligent software — from the interface and API to payments, databases and AWS. Today I'm focused on connecting LLMs, tools and agents to production systems.
+Full-Stack Developer with 3+ years of experience building responsive web applications, backend services, REST APIs, and integrations. I work across frontend, backend, databases, deployment, and third-party services to ship practical products.
 
-**CORE SYSTEMS** · Scalable SaaS · REST APIs & WebSockets · Auth/RBAC/OTP · Payment gateways · Cloud deployment
+**CORE SYSTEMS** · React · Node.js · Express · PHP/Laravel · REST APIs · WebSockets · SQL/NoSQL databases · Payments · AWS
 
-**CURRENT THREAD** · AI-powered applications · Agent integration · Forward Deployed Engineering
+**CURRENT FOCUS** · AI-powered applications · AI agent integration · Forward Deployed Engineering
 
 ---
 
-## `02` // DATA FLOW
+## `02` // EXPERIENCE
+
+*Employer and client names are intentionally omitted.*
+
+### Full-Stack Developer · Nov 2025–Present
+
+- Build scalable applications with React, Node.js, Express, and MongoDB.
+- Develop REST APIs, authentication, payment flows, and third-party integrations.
+- Contribute to CRM, property-management, and business applications.
+
+### Backend Developer · Jul 2024–Aug 2025
+
+- Develop backend systems for e-commerce and property applications.
+- Build APIs, database features, and payment integrations across MySQL and MongoDB.
+- Contribute to a live driver-learning booking platform serving learners and drivers.
+
+### Web App Developer · Jul 2023–Jun 2024
+
+- Build and maintain websites and web applications with PHP and Laravel.
+- Deliver feature updates, maintenance, and bug fixes for CRM, property-planning, and business products.
+
+---
+
+## `03` // EDUCATION
+
+**B.Tech, Computer Science — Software Engineering**
+
+Kanad Institute of Engineering and Management (MAKAUT) · 2023 · CGPA 8.80/10
+
+**Diploma, Computer Science Technology**
+
+Asansol Institute of Engineering and Management Polytechnic (WBSCTE) · 2019 · CGPA 8.89/10
+
+---
+
+## `04` // DATA FLOW
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#064e3b','primaryTextColor':'#e6fffa','primaryBorderColor':'#5eead4','lineColor':'#5eead4','secondaryColor':'#0f172a','tertiaryColor':'#020617','clusterBkg':'#020617','clusterBorder':'#334155'}}}%%
@@ -60,38 +95,43 @@ flowchart LR
 
 ---
 
-## `03` // DEPLOYED SYSTEMS
+## `05` // PROFESSIONAL WORK
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://www.bilzaro.com">◆ BILZARO</a></h3>
-      <p>Billing, GST invoicing, inventory and shop management in one SaaS platform.</p>
-      <code>SAAS</code> <code>INVOICING</code> <code>INVENTORY</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://www.upisplit.in">◆ UPI SPLIT</a></h3>
-      <p>Splits larger UPI payments into multiple QR codes below the ₹2,000 threshold.</p>
-      <code>UPI</code> <code>QR</code> <code>PAYMENTS</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◆ SMARTBOT AI</h3>
-      <p>An AI-powered chatbot built to understand questions and return useful responses.</p>
-      <code>AI</code> <code>CHATBOT</code> <code>LLM</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◆ RAILWAY PNR STATUS</h3>
-      <p>Instant Indian Railway PNR lookup and booking status updates.</p>
-      <code>API</code> <code>REAL-TIME</code> <code>RAILWAY</code>
-    </td>
-  </tr>
-</table>
+Selected web, website, and backend/mobile projects. Some work has since moved to other domains; these are the links currently available. Client and employer names are omitted.
+
+### Web applications
+
+- [Property marketplace](https://www.dealonproperty.com)
+- [Stays and accommodation platform](https://gharanastays.com)
+- [Business web application](https://project.consac.com)
+- [Property and building plans platform](https://barndoplans.com)
+- [Forms and workflow application](https://ae.billionforms.com)
+
+### Websites
+
+- [Static business website](https://adimperial.in)
+- [Legacy dynamic website](https://sjccrj.org/newwebsite/index.html)
+- [Legacy static website](http://www.iidjk.com)
+
+### Backend and mobile products
+
+- [Driver-learning app — learner client](https://play.google.com/store/apps/details?id=com.drivys.mobile&hl=en_IN)
+- [Driver-learning app — driver client](https://play.google.com/store/apps/details?id=com.firstdelivery.driverapp&hl=en_IN)
+- [Travel agency mobile app](https://play.google.com/store/apps/details?id=com.asfur.mobile&hl=en_IN)
+- [Property brokerage mobile app](https://play.google.com/store/apps/details?id=com.maxhomeproperty.mobileapp&hl=en_IN)
 
 ---
 
-## `04` // TOOLCHAIN
+## `06` // PERSONAL BUILDS
+
+- [Bilzaro](https://www.bilzaro.com) — SaaS for billing, GST invoicing, inventory, and shop management.
+- [UPI Split](https://upisplit.in) — splits large UPI payments into multiple QR codes below ₹2,000.
+- [SmartBot AI](https://github.com/Mosaib?tab=repositories) — AI chatbot that provides intelligent responses.
+- [Railway PNR Status](https://github.com/Mosaib?tab=repositories) — Indian Railway PNR lookup and booking updates.
+
+---
+
+## `07` // TOOLCHAIN
 
 <div align="center">
 
@@ -100,6 +140,8 @@ flowchart LR
 ![React](https://img.shields.io/badge/REACT-020617?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/NEXT.JS-020617?style=flat-square&logo=nextdotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-020617?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-020617?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-020617?style=flat-square&logo=css3&logoColor=1572B6)
 ![Tailwind](https://img.shields.io/badge/TAILWIND-020617?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![Bootstrap](https://img.shields.io/badge/BOOTSTRAP-020617?style=flat-square&logo=bootstrap&logoColor=7952B3)
 
@@ -109,6 +151,7 @@ flowchart LR
 ![Express](https://img.shields.io/badge/EXPRESS-020617?style=flat-square&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-020617?style=flat-square&logo=php&logoColor=AEB2D5)
 ![Laravel](https://img.shields.io/badge/LARAVEL-020617?style=flat-square&logo=laravel&logoColor=FF2D20)
+![Eloquent](https://img.shields.io/badge/ELOQUENT-020617?style=flat-square&logo=laravel&logoColor=FF2D20)
 ![Python](https://img.shields.io/badge/PYTHON-020617?style=flat-square&logo=python&logoColor=3776AB)
 ![Socket.io](https://img.shields.io/badge/SOCKET.IO-020617?style=flat-square&logo=socketdotio&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI_AGENTS-020617?style=flat-square&logo=openai&logoColor=5eead4)
@@ -129,33 +172,29 @@ flowchart LR
 ![GitLab](https://img.shields.io/badge/GITLAB-020617?style=flat-square&logo=gitlab&logoColor=FC6D26)
 ![Postman](https://img.shields.io/badge/POSTMAN-020617?style=flat-square&logo=postman&logoColor=FF6C37)
 ![Jest](https://img.shields.io/badge/JEST-020617?style=flat-square&logo=jest&logoColor=C21325)
+![Mocha](https://img.shields.io/badge/MOCHA-020617?style=flat-square&logo=mocha&logoColor=8D6748)
+
+**API + SECURITY** · REST APIs · Third-party APIs · WebSockets · JWT · OAuth · RBAC · OTP
+
+**INTEGRATIONS** · Payment gateways · Email services · SMS gateways
+
+**CLOUD + DELIVERY** · AWS EC2/S3/IAM · VPS hosting · Linux · CI/CD · SSL · cPanel
+
+**ENGINEERING PRACTICES** · MVC · Microservices · Performance optimization · Agile/Scrum
 
 </div>
 
 ---
 
-## `05` // ACTIVE PROCESSES
+## `08` // CURRENT FOCUS
 
-```text
-┌─ mosaib.runtime ────────────────────────────────────────────────┐
-│  PID 001  [RUNNING]  AI-powered application development         │
-│  PID 002  [RUNNING]  Agent workflows in real production systems │
-│  PID 003  [RUNNING]  Forward Deployed Engineering research      │
-│  PID 004  [RUNNING]  SaaS products for real business problems   │
-└─────────────────────────────────────────────────────────────────┘
-```
-
-```text
-FULL-STACK PRODUCT BUILD   ██████████████████░░  90%
-BACKEND & REST APIs        ███████████████████░  95%
-AUTH · PAYMENTS · RBAC     ██████████████████░░  90%
-CLOUD / DEVOPS             ███████████████░░░░░  75%
-AI APPLICATIONS & AGENTS   ████████████░░░░░░░░  60%  [TRAINING]
-```
+- Exploring Forward Deployed Engineering.
+- Building familiarity with AI-powered applications and AI agent integration.
+- Applying full-stack experience to practical product problems.
 
 ---
 
-## `06` // COMMIT PULSE
+## `09` // COMMIT PULSE
 
 <div align="center">
 
@@ -165,7 +204,7 @@ AI APPLICATIONS & AGENTS   ████████████░░░░░�
 
 ---
 
-## `07` // TELEMETRY
+## `10` // TELEMETRY
 
 <div align="center">
 
@@ -180,7 +219,7 @@ AI APPLICATIONS & AGENTS   ████████████░░░░░�
 
 ---
 
-## `08` // OPEN CHANNEL
+## `11` // OPEN CHANNEL
 
 <div align="center">
 
