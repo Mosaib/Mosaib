@@ -159,7 +159,7 @@ AI APPLICATIONS & AGENTS   ████████████░░░░░�
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mosaib/Mosaib/output/github-contribution-grid-snake.gif?v=1" width="100%" alt="Animated GitHub contribution heatmap" />
+<img src="https://ghchart.rshah.org/14b8a6/Mosaib" width="100%" alt="GitHub contribution heatmap" />
 
 </div>
 
