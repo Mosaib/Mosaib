@@ -1,240 +1,228 @@
-<!-- Save as README.md inside a PUBLIC repo named exactly: Mosaib/Mosaib -->
+<!-- MOSAIB / SYSTEM PROFILE -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0f172a,100:064e3b&height=260&section=header&text=MD%20MOSAIB%20KHAN&fontSize=58&fontColor=00ffd5&animation=twinkling&fontAlignY=38&desc=%5B%20Full%20Stack%20Engineer%20%2B%20AI%20Agent%20Builder%20%5D&descSize=20&descColor=a5f3fc&descAlignY=60" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:111827,72:064e3b,100:020617&height=300&section=header&text=MD%20MOSAIB%20KHAN&fontSize=54&fontColor=e6fffa&animation=twinkling&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20AI%20AGENT%20BUILDER&descSize=18&descAlignY=62&descColor=5eead4" alt="Md Mosaib Khan — Full-Stack Engineer and AI Agent Builder" />
 
-<a href="https://github.com/Mosaib">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=00FFD5&background=00000000&center=true&vCenter=true&width=760&height=60&lines=%3E+booting+mosaib.ai+...+%5BOK%5D;%3E+loading+modules%3A+React+%7C+Node+%7C+Laravel+%7C+AWS;%3E+mounting+agents%3A+LLMs+%2B+tools+%2B+APIs;%3E+status%3A+building+smarter+software+that+ships" alt="Typing SVG" />
-</a>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1000&color=5EEAD4&background=020617&center=true&vCenter=true&width=360&height=55&lines=%3E+initializing+mosaib.system;%3E+agents+%2B+APIs+%2B+cloud;%3E+turning+ideas+into+software" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=5EEAD4&background=020617&center=true&vCenter=true&width=760&height=60&lines=%3E+initializing+mosaib.system+...+%5BREADY%5D;%3E+loading%3A+React+%7C+Node.js+%7C+Laravel+%7C+AWS;%3E+mounting+agents%3A+LLMs+%2B+tools+%2B+memory;%3E+status%3A+building+software+that+ships" alt="Animated system status" />
+</picture>
 
-<br/><br/>
+<br/>
 
-![Views](https://komarev.com/ghpvc/?username=Mosaib&label=SYSTEM%20VISITS&color=00ffd5&style=for-the-badge&labelColor=0f172a)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-md--mosaib--khan-00ffd5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a)](https://linkedin.com/in/md-mosaib-khan)
-[![Mail](https://img.shields.io/badge/MAIL-mosaibkhan73@gmail.com-00ffd5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a)](mailto:mosaibkhan73@gmail.com)
+[![Portfolio](https://img.shields.io/badge/●_AVAILABLE_FOR_WORK-020617?style=for-the-badge&logo=github&logoColor=5eead4&labelColor=064e3b)](https://github.com/Mosaib)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=0f172a)](https://linkedin.com/in/md-mosaib-khan)
+[![Email](https://img.shields.io/badge/EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=0f172a)](mailto:mosaibkhan73@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=Mosaib&label=SIGNALS&style=for-the-badge&color=064e3b&labelColor=020617)
 
 </div>
 
-```text
-  __  __  ___  ___   _   ___ ___    _  __ _  _   _   _  _
- |  \/  |/ _ \/ __| /_\ |_ _| _ )  | |/ /| || | /_\ | \| |
- | |\/| | (_) \__ \/ _ \ | || _ \  | ' < | __ |/ _ \| .` |
- |_|  |_|\___/|___/_/ \_\___|___/  |_|\_\|_||_/_/ \_\_|\_|
+<br/>
 
- >> neural_core: ONLINE     >> agents: READY     >> coffee: LOW
+```diff
++  NODE      Md Mosaib Khan
++  LOCATION  Asansol, West Bengal, India
++  ROLE      Full-Stack Engineer / AI Agent Builder
++  EDUCATION B.Tech CSE — Software Engineering, CGPA 8.80
++  STATUS    3+ years shipping products · exploring forward deployed engineering
 ```
 
 ---
 
-## 💬 `ai.chat`
-
-```text
-visitor@github:~$ who is mosaib?
-
-mosaib.ai > Full stack engineer with 3+ years of experience building
-            SaaS products, REST APIs, payment flows and cloud deployments.
-            Currently wiring LLMs and AI agents into real-world software.
-
-visitor@github:~$ can he build my idea?
-
-mosaib.ai > Probably. Frontend, backend, database, deployment, and now AI.
-            Scroll down, then send an email. ⚡
-```
-
----
-
-## 🧠 `agent.profile`
-
-```yaml
-name: Md Mosaib Khan
-type: Full Stack Engineer
-experience: 3+ years
-base: Asansol, West Bengal, India
-education: B.Tech CSE (Software Engineering), CGPA 8.80
-
-core_skills:
-  - Scalable web apps & SaaS
-  - REST APIs, WebSockets, Microservices
-  - Auth, RBAC, OTP, Payment Gateways
-  - Cloud deployment & server management
-
-now_training_on:
-  - AI-powered applications
-  - AI agent integration
-  - Forward Deployed Engineering (FDE)
-
-mission: "Turn real-world problems into practical, intelligent software."
-```
-
----
-
-## ⚙️ `system.architecture`
-
-```mermaid
-flowchart LR
-    U([👤 User]) --> F[⚛️ React / Next.js]
-    F --> A[🟢 Node.js / Laravel API]
-    A --> D[(🗄️ MongoDB / MySQL / PostgreSQL)]
-    A --> R[(⚡ Redis Cache)]
-    A --> L{{🤖 LLM + Tools}}
-    L --> AG[🧩 AI Agents]
-    A --> P[💳 Payments / SMS / Email]
-    A --> C[☁️ AWS EC2 · S3 · IAM]
-```
-
----
-
-## 🚀 `projects.deployed`
+## `01` // WHOAMI
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧾 <a href="https://www.bilzaro.com">Bilzaro</a></h3>
-      <p>SaaS platform for <b>billing, GST invoicing, inventory</b> and shop management.</p>
-      <code>SaaS</code> <code>Invoicing</code> <code>Inventory</code> <code>GST</code>
+    <td width="58%" valign="top">
+
+```text
+mosaib@github:~$ cat mission.txt
+
+I turn real-world problems into practical,
+intelligent software — from the interface
+and API to payments, databases and AWS.
+
+Today I'm focused on connecting LLMs,
+tools and agents to production systems.
+```
+
     </td>
-    <td width="50%" valign="top">
-      <h3>💸 <a href="https://www.upisplit.in">UPI Split</a></h3>
-      <p>Splits large UPI payments into <b>multiple QR codes below ₹2,000</b>.</p>
-      <code>Web App</code> <code>UPI</code> <code>QR</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 SmartBot AI</h3>
-      <p>AI-powered chatbot delivering <b>intelligent responses</b> to user queries.</p>
-      <code>AI</code> <code>Chatbot</code> <code>LLM</code><br/>
-      <!-- TODO: replace with exact repo link -->
-      <a href="https://github.com/Mosaib?tab=repositories">▶ view source</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚆 Railway PNR Status</h3>
-      <p>Check <b>Indian Railway PNR status</b> and booking updates instantly.</p>
-      <code>API</code> <code>Real-time</code> <code>Python/JS</code><br/>
-      <!-- TODO: replace with exact repo link -->
-      <a href="https://github.com/Mosaib?tab=repositories">▶ view source</a>
+    <td width="42%" valign="top">
+
+```yaml
+core:
+  - Scalable SaaS platforms
+  - REST APIs & WebSockets
+  - Auth · RBAC · OTP
+  - Payment gateways
+  - Cloud deployment
+
+current_thread:
+  - AI-powered applications
+  - Agent integration
+  - Forward Deployed Engineering
+```
+
     </td>
   </tr>
 </table>
 
 ---
 
-## 🧰 `stack.load()`
+## `02` // DATA FLOW
 
-**Frontend**
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#064e3b','primaryTextColor':'#e6fffa','primaryBorderColor':'#5eead4','lineColor':'#5eead4','secondaryColor':'#0f172a','tertiaryColor':'#020617','clusterBkg':'#020617','clusterBorder':'#334155'}}}%%
+flowchart LR
+    USER([User]) --> UI[React / Next.js]
+    UI --> API{Node.js / Laravel}
+    API --> DB[(MongoDB / MySQL / PostgreSQL)]
+    API --> CACHE[(Redis)]
+    API --> AI{{LLM + Tools}}
+    AI --> AGENT[[AI Agents]]
+    API --> BUSINESS[Payments / SMS / Email]
+    API --> CLOUD[AWS EC2 / S3 / IAM]
 
-![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind](https://img.shields.io/badge/Tailwind-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0f172a?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
-
-**Backend & AI**
-
-![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0f172a?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=777BB4)
-![Laravel](https://img.shields.io/badge/Laravel-0f172a?style=for-the-badge&logo=laravel&logoColor=FF2D20)
-![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB)
-![Socket.io](https://img.shields.io/badge/Socket.io-0f172a?style=for-the-badge&logo=socketdotio&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-0f172a?style=for-the-badge&logo=openai&logoColor=00ffd5)
-
-**Data**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![MySQL](https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-0f172a?style=for-the-badge&logo=redis&logoColor=DC382D)
-![Prisma](https://img.shields.io/badge/Prisma-0f172a?style=for-the-badge&logo=prisma&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-0f172a?style=for-the-badge&logo=sqlite&logoColor=75b9e4)
-
-**Cloud & Tools**
-
-![AWS](https://img.shields.io/badge/AWS-0f172a?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![Linux](https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-0f172a?style=for-the-badge&logo=gitlab&logoColor=FC6D26)
-![Postman](https://img.shields.io/badge/Postman-0f172a?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Jest](https://img.shields.io/badge/Jest-0f172a?style=for-the-badge&logo=jest&logoColor=C21325)
+    style USER fill:#020617,stroke:#5eead4,color:#e6fffa
+    style AGENT fill:#064e3b,stroke:#5eead4,color:#e6fffa
+```
 
 ---
 
-## 📡 `skills.status`
+## `03` // DEPLOYED SYSTEMS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.bilzaro.com">◆ BILZARO</a></h3>
+      <p>Billing, GST invoicing, inventory and shop management in one SaaS platform.</p>
+      <code>SAAS</code> <code>INVOICING</code> <code>INVENTORY</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.upisplit.in">◆ UPI SPLIT</a></h3>
+      <p>Splits larger UPI payments into multiple QR codes below the ₹2,000 threshold.</p>
+      <code>UPI</code> <code>QR</code> <code>PAYMENTS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◆ SMARTBOT AI</h3>
+      <p>An AI-powered chatbot built to understand questions and return useful responses.</p>
+      <code>AI</code> <code>CHATBOT</code> <code>LLM</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◆ RAILWAY PNR STATUS</h3>
+      <p>Instant Indian Railway PNR lookup and booking status updates.</p>
+      <code>API</code> <code>REAL-TIME</code> <code>RAILWAY</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+## `04` // TOOLCHAIN
+
+<div align="center">
+
+**INTERFACE**
+
+![React](https://img.shields.io/badge/REACT-020617?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/NEXT.JS-020617?style=flat-square&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-020617?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Tailwind](https://img.shields.io/badge/TAILWIND-020617?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Bootstrap](https://img.shields.io/badge/BOOTSTRAP-020617?style=flat-square&logo=bootstrap&logoColor=7952B3)
+
+**ENGINE**
+
+![Node.js](https://img.shields.io/badge/NODE.JS-020617?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/EXPRESS-020617?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-020617?style=flat-square&logo=php&logoColor=AEB2D5)
+![Laravel](https://img.shields.io/badge/LARAVEL-020617?style=flat-square&logo=laravel&logoColor=FF2D20)
+![Python](https://img.shields.io/badge/PYTHON-020617?style=flat-square&logo=python&logoColor=3776AB)
+![Socket.io](https://img.shields.io/badge/SOCKET.IO-020617?style=flat-square&logo=socketdotio&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_AGENTS-020617?style=flat-square&logo=openai&logoColor=5eead4)
+
+**STORAGE + INFRA**
+
+![MongoDB](https://img.shields.io/badge/MONGODB-020617?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MYSQL-020617?style=flat-square&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-020617?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/REDIS-020617?style=flat-square&logo=redis&logoColor=DC382D)
+![Prisma](https://img.shields.io/badge/PRISMA-020617?style=flat-square&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLITE-020617?style=flat-square&logo=sqlite&logoColor=75B9E4)
+
+![AWS](https://img.shields.io/badge/AWS-020617?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Linux](https://img.shields.io/badge/LINUX-020617?style=flat-square&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/GIT-020617?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GITHUB-020617?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GITLAB-020617?style=flat-square&logo=gitlab&logoColor=FC6D26)
+![Postman](https://img.shields.io/badge/POSTMAN-020617?style=flat-square&logo=postman&logoColor=FF6C37)
+![Jest](https://img.shields.io/badge/JEST-020617?style=flat-square&logo=jest&logoColor=C21325)
+
+</div>
+
+---
+
+## `05` // ACTIVE PROCESSES
 
 ```text
-Full Stack Development   [██████████████████░░]  90%
-Backend & REST APIs      [███████████████████░]  95%
-Auth, Payments, RBAC     [██████████████████░░]  90%
-Cloud / DevOps (AWS)     [███████████████░░░░░]  75%
-AI Apps & Agents         [████████████░░░░░░░░]  60%  ← training in progress
+┌─ mosaib.runtime ────────────────────────────────────────────────┐
+│  PID 001  [RUNNING]  AI-powered application development         │
+│  PID 002  [RUNNING]  Agent workflows in real production systems │
+│  PID 003  [RUNNING]  Forward Deployed Engineering research      │
+│  PID 004  [RUNNING]  SaaS products for real business problems   │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+```text
+FULL-STACK PRODUCT BUILD   ██████████████████░░  90%
+BACKEND & REST APIs        ███████████████████░  95%
+AUTH · PAYMENTS · RBAC     ██████████████████░░  90%
+CLOUD / DEVOPS             ███████████████░░░░░  75%
+AI APPLICATIONS & AGENTS   ████████████░░░░░░░░  60%  [TRAINING]
 ```
 
 ---
 
-## 🔭 `currently.running`
-
-```bash
-$ ps aux | grep mosaib
-  PID 001  ▶ building AI-powered applications
-  PID 002  ▶ integrating AI agents into real products
-  PID 003  ▶ exploring Forward Deployed Engineering (FDE)
-  PID 004  ▶ shipping SaaS that solves real business problems
-```
-
----
-
-## 📈 `commit.pulse` — contribution graph
+## `06` // COMMIT PULSE
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mosaib&bg_color=020617&color=00ffd5&line=00ffd5&point=ffffff&area=true&area_color=00ffd5&hide_border=true&custom_title=Commit%20Pulse%20-%20Last%2031%20Days" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mosaib&bg_color=020617&color=5eead4&line=14b8a6&point=e6fffa&area=true&area_color=134e4a&hide_border=true&custom_title=COMMIT%20PULSE%20/%2031%20DAYS" width="100%" alt="Animated contribution graph" />
 
-<br/>
+<img src="https://streak-stats.demolab.com?user=Mosaib&theme=dark&hide_border=true&background=020617&ring=5eead4&fire=14b8a6&currStreakLabel=5eead4&sideLabels=cbd5e1&dates=64748b" alt="GitHub contribution streak" />
 
-### 🟩 Contribution Heatmap
-
-<img src="https://ghchart.rshah.org/00ffd5/Mosaib" alt="Contribution heatmap" width="100%" />
+<img src="https://ghchart.rshah.org/14b8a6/Mosaib" alt="GitHub contribution heatmap" width="100%" />
 
 </div>
 
 ---
 
-## 📊 `telemetry`
+## `07` // TELEMETRY
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mosaib&show_icons=true&theme=radical&hide_border=true&bg_color=0f172a&title_color=00ffd5&icon_color=00ffd5&text_color=e2e8f0&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mosaib&layout=compact&theme=radical&hide_border=true&bg_color=0f172a&title_color=00ffd5&text_color=e2e8f0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mosaib&show_icons=true&theme=transparent&hide_border=true&title_color=5eead4&icon_color=14b8a6&text_color=cbd5e1&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mosaib&layout=compact&theme=transparent&hide_border=true&title_color=5eead4&text_color=cbd5e1" />
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mosaib&theme=radical" height="170" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mosaib&theme=radical" height="170" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Mosaib&theme=radical&hide_border=true&background=0f172a&ring=00ffd5&fire=00ffd5&currStreakLabel=00ffd5" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Mosaib&theme=onedark&no-frame=true&row=1&column=6" />
+<img src="https://github-profile-trophy.vercel.app/?username=Mosaib&theme=matrix&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
 
 </div>
 
 ---
 
-## 🤝 `connect.init()`
+## `08` // OPEN CHANNEL
+
+<div align="center">
 
 > Open to **freelance work, collaborations, and AI / full-stack opportunities.**
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/INITIATE_LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=064e3b)](https://linkedin.com/in/md-mosaib-khan)
+[![Email](https://img.shields.io/badge/INITIATE_EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=064e3b)](mailto:mosaibkhan73@gmail.com)
 
-[![Bilzaro](https://img.shields.io/badge/SEE-BILZARO-00ffd5?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a)](https://www.bilzaro.com)
-[![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-00ffd5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a)](https://linkedin.com/in/md-mosaib-khan)
-[![Mail](https://img.shields.io/badge/SEND-EMAIL-00ffd5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a)](mailto:mosaibkhan73@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:0f172a,100:020617&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:020617&height=120&section=footer&animation=twinkling" alt="Animated footer" />
 
 </div>
