@@ -100,7 +100,7 @@ Selected web, website, and backend/mobile projects. Client and employer names an
 - Business web application
 - Property and building plans platform
 - Forms and workflow application
-- E-Commerce
+- E-commerce platforms
 
 ### Websites
 
@@ -117,7 +117,6 @@ Selected web, website, and backend/mobile projects. Client and employer names an
 
 ### Additional project work
 
-- E-commerce platforms, including backend development and integrations
 - AI-powered applications and chatbot projects
 
 ---
