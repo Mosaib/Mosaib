@@ -32,41 +32,11 @@
 
 ## `01` // WHOAMI
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
+I turn real-world problems into practical, intelligent software — from the interface and API to payments, databases and AWS. Today I'm focused on connecting LLMs, tools and agents to production systems.
 
-```text
-mosaib@github:~$ cat mission.txt
+**CORE SYSTEMS** · Scalable SaaS · REST APIs & WebSockets · Auth/RBAC/OTP · Payment gateways · Cloud deployment
 
-I turn real-world problems into practical,
-intelligent software — from the interface
-and API to payments, databases and AWS.
-
-Today I'm focused on connecting LLMs,
-tools and agents to production systems.
-```
-
-    </td>
-    <td width="42%" valign="top">
-
-```yaml
-core:
-  - Scalable SaaS platforms
-  - REST APIs & WebSockets
-  - Auth · RBAC · OTP
-  - Payment gateways
-  - Cloud deployment
-
-current_thread:
-  - AI-powered applications
-  - Agent integration
-  - Forward Deployed Engineering
-```
-
-    </td>
-  </tr>
-</table>
+**CURRENT THREAD** · AI-powered applications · Agent integration · Forward Deployed Engineering
 
 ---
 
@@ -189,9 +159,7 @@ AI APPLICATIONS & AGENTS   ████████████░░░░░�
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mosaib&bg_color=020617&color=5eead4&line=14b8a6&point=e6fffa&area=true&area_color=134e4a&hide_border=true&custom_title=COMMIT%20PULSE%20/%2031%20DAYS" width="100%" alt="Animated contribution graph" />
-
-<img src="https://streak-stats.demolab.com?user=Mosaib&theme=dark&hide_border=true&background=020617&ring=5eead4&fire=14b8a6&currStreakLabel=5eead4&sideLabels=cbd5e1&dates=64748b" alt="GitHub contribution streak" />
+<img src="https://raw.githubusercontent.com/Mosaib/Mosaib/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph" />
 
 <img src="https://ghchart.rshah.org/14b8a6/Mosaib" alt="GitHub contribution heatmap" width="100%" />
 
@@ -208,7 +176,7 @@ AI APPLICATIONS & AGENTS   ████████████░░░░░�
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Mosaib&theme=matrix&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mosaib&theme=github_dark" width="100%" alt="GitHub profile summary" />
 
 </div>
 
