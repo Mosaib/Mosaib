@@ -16,6 +16,32 @@
 
 </div>
 
+```text
+  __  __  ___  ___   _   ___ ___    _  __ _  _   _   _  _
+ |  \/  |/ _ \/ __| /_\ |_ _| _ )  | |/ /| || | /_\ | \| |
+ | |\/| | (_) \__ \/ _ \ | || _ \  | ' < | __ |/ _ \| .` |
+ |_|  |_|\___/|___/_/ \_\___|___/  |_|\_\|_||_/_/ \_\_|\_|
+
+ >> neural_core: ONLINE     >> agents: READY     >> coffee: LOW
+```
+
+---
+
+## 💬 `ai.chat`
+
+```text
+visitor@github:~$ who is mosaib?
+
+mosaib.ai > Full stack engineer with 3+ years of experience building
+            SaaS products, REST APIs, payment flows and cloud deployments.
+            Currently wiring LLMs and AI agents into real-world software.
+
+visitor@github:~$ can he build my idea?
+
+mosaib.ai > Probably. Frontend, backend, database, deployment, and now AI.
+            Scroll down, then send an email. ⚡
+```
+
 ---
 
 ## 🧠 `agent.profile`
@@ -159,12 +185,33 @@ $ ps aux | grep mosaib
 
 ---
 
+## 📈 `commit.pulse` — contribution graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mosaib&bg_color=020617&color=00ffd5&line=00ffd5&point=ffffff&area=true&area_color=00ffd5&hide_border=true&custom_title=Commit%20Pulse%20-%20Last%2031%20Days" width="100%" alt="Contribution activity graph" />
+
+<br/>
+
+### 🟩 Contribution Heatmap
+
+<img src="https://ghchart.rshah.org/00ffd5/Mosaib" alt="Contribution heatmap" width="100%" />
+
+</div>
+
+---
+
 ## 📊 `telemetry`
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mosaib&show_icons=true&theme=radical&hide_border=true&bg_color=0f172a&title_color=00ffd5&icon_color=00ffd5&text_color=e2e8f0&count_private=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mosaib&layout=compact&theme=radical&hide_border=true&bg_color=0f172a&title_color=00ffd5&text_color=e2e8f0" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mosaib&theme=radical" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mosaib&theme=radical" height="170" />
 
 <br/>
 
