@@ -65,13 +65,7 @@ Full-Stack Developer with 3+ years of experience building responsive web applica
 
 ## `03` // EDUCATION
 
-**B.Tech, Computer Science — Software Engineering**
-
-Kanad Institute of Engineering and Management (MAKAUT) · 2023 · CGPA 8.80/10
-
-**Diploma, Computer Science Technology**
-
-Asansol Institute of Engineering and Management Polytechnic (WBSCTE) · 2019 · CGPA 8.89/10
+**B.Tech, Computer Science — Software Engineering** · 2023 · CGPA 8.80/10
 
 ---
 
@@ -97,28 +91,28 @@ flowchart LR
 
 ## `05` // PROFESSIONAL WORK
 
-Selected web, website, and backend/mobile projects. Some work has since moved to other domains; these are the links currently available. Client and employer names are omitted.
+Selected web, website, and backend/mobile projects. Client and employer names and project links are omitted.
 
 ### Web applications
 
-- [Property marketplace](https://www.dealonproperty.com)
-- [Stays and accommodation platform](https://gharanastays.com)
-- [Business web application](https://project.consac.com)
-- [Property and building plans platform](https://barndoplans.com)
-- [Forms and workflow application](https://ae.billionforms.com)
+- Property marketplace
+- Stays and accommodation platform
+- Business web application
+- Property and building plans platform
+- Forms and workflow application
 
 ### Websites
 
-- [Static business website](https://adimperial.in)
-- [Legacy dynamic website](https://sjccrj.org/newwebsite/index.html)
-- [Legacy static website](http://www.iidjk.com)
+- Static business website
+- Legacy dynamic website
+- Legacy static website
 
 ### Backend and mobile products
 
-- [Driver-learning app — learner client](https://play.google.com/store/apps/details?id=com.drivys.mobile&hl=en_IN)
-- [Driver-learning app — driver client](https://play.google.com/store/apps/details?id=com.firstdelivery.driverapp&hl=en_IN)
-- [Travel agency mobile app](https://play.google.com/store/apps/details?id=com.asfur.mobile&hl=en_IN)
-- [Property brokerage mobile app](https://play.google.com/store/apps/details?id=com.maxhomeproperty.mobileapp&hl=en_IN)
+- Driver-learning app — learner client
+- Driver-learning app — driver client
+- Travel agency mobile app
+- Property brokerage mobile app
 
 ---
 
