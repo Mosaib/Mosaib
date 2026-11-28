@@ -48,7 +48,7 @@ Full-Stack Developer with 3+ years of experience building responsive web applica
 
 - Build scalable applications with React, Node.js, Express, and MongoDB.
 - Develop REST APIs, authentication, payment flows, and third-party integrations.
-- Contribute to CRM, property-management, and business applications.
+- Contribute to CRM, property-management, e-commerce, and business applications.
 
 ### Backend Developer · Jul 2024–Aug 2025
 
@@ -100,6 +100,7 @@ Selected web, website, and backend/mobile projects. Client and employer names an
 - Business web application
 - Property and building plans platform
 - Forms and workflow application
+- E-Commerce
 
 ### Websites
 
@@ -113,6 +114,11 @@ Selected web, website, and backend/mobile projects. Client and employer names an
 - Driver-learning app — driver client
 - Travel agency mobile app
 - Property brokerage mobile app
+
+### Additional project work
+
+- E-commerce platforms, including backend development and integrations
+- AI-powered applications and chatbot projects
 
 ---
 
